@@ -8,9 +8,10 @@
 
 Written in [Monkey C](https://developer.garmin.com/connect-iq/monkey-c/) for Connect IQ.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-46e06a.svg)](LICENSE)
-[![Platform](https://img.shields.io/badge/Platform-Garmin%20Connect%20IQ-5AB6E6.svg)](https://developer.garmin.com/connect-iq/)
-[![Devices](https://img.shields.io/badge/Devices-fenix%20·%20tactix%20·%20Instinct-ffcc3c.svg)](#-supported-devices)
+[![Downloads, newest release, stars and license](https://chrisdfennell.github.io/img/badges/repo/GridRecon.svg)](https://github.com/chrisdfennell/GridRecon/releases)
+
+[![Platform](https://chrisdfennell.github.io/img/badges/made/platform-garmin-connect-iq.svg)](https://developer.garmin.com/connect-iq/)
+[![Devices](https://chrisdfennell.github.io/img/badges/made/devices-fenix-tactix-instinct.svg)](#-supported-devices)
 
 </div>
 
